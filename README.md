@@ -4,7 +4,7 @@
 
 <br><br>
 
-<a href="https://www.linkedin.com/in/emmett-sewell"><img src="assets/btn-linkedin.svg" alt="LinkedIn: emmett-sewell" height="44"></a>
+<a href="https://www.linkedin.com/in/emmett-sewell-776373264"><img src="assets/btn-linkedin.svg" alt="LinkedIn: emmett-sewell-776373264" height="44"></a>
 <!-- TODO(Emmett): add an email link here once you pick the address to show publicly. -->
 
 </div>

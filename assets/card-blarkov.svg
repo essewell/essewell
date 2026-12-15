@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="170" viewBox="0 0 460 170" role="img" aria-label="blarkov: Early Android prototype exploring what an extraction shooter could feel like on a phone.">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/><stop offset=".5" stop-color="#2dd4bf"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></linearGradient>
+  <clipPath id="f"><rect width="460" height="170" rx="12"/></clipPath></defs>
+  <rect width="460" height="170" rx="12" fill="#111821"/>
+  <rect x=".5" y=".5" width="459" height="169" rx="12" fill="none" stroke="#1f2c39"/>
+  <g clip-path="url(#f)"><rect y="167" width="160" height="3" fill="url(#g)"><animate attributeName="x" values="-160;460" dur="5.4s" repeatCount="indefinite"/></rect></g>
+  <circle cx="34" cy="34" r="4" fill="#f5b94a"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+  <text x="46" y="38" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="2" fill="#f5b94a">PROJECT</text>
+  <text x="28" y="66" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#e6edf3">blarkov</text>
+  <text x="28" y="92" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8b98a5">Early Android prototype exploring what an extraction</text><text x="28" y="112" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8b98a5">shooter could feel like on a phone.</text><rect x="28" y="124" width="64" height="24" rx="12" fill="#13222a" stroke="#1d4a4a"/><text x="60" y="140" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#2dd4bf">Kotlin</text><rect x="100.4" y="124" width="72" height="24" rx="12" fill="#13222a" stroke="#1d4a4a"/><text x="136" y="140" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#2dd4bf">Android</text>
+</svg>
